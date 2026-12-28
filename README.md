@@ -21,3 +21,4 @@ Design Verification (DV) Engineer focused on **SystemVerilog (IEEE 1800)**, **UV
 ## Open-Source Forks & Tooling
 
 - [**milankubavat/svlang**](https://github.com/milankubavat/svlang) — Fork of [`mayurkubavat/svlang`](https://github.com/mayurkubavat/svlang) (pure-Rust IEEE 1800-2023 SystemVerilog & IEEE 1800.2 UVM compiler SDK & 478-rule linter).
+- [**milankubavat/informal**](https://github.com/milankubavat/informal) — Fork of [`mayurkubavat/informal`](https://github.com/mayurkubavat/informal) (open-source formal verification toolkit for digital designs: SystemVerilog/SVA front end, IC3/BMC/k-induction portfolio, FPV shell & desktop workbench).
